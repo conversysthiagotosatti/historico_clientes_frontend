@@ -1,0 +1,143 @@
+:root {
+  --blue-primary: #1e40af;     /* azul corporativo */
+  --blue-hover: #2563eb;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --white: #ffffff;
+}
+
+/* HEADER */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  background: var(--blue-primary);
+}
+
+.topbar__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  height: 64px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topbar__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.topbar__menuBtn {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: var(--white);
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.topbar__menuBtn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.topbar__logo {
+  height: 32px;
+  width: auto;
+}
+
+/* USER AREA */
+.userBtnWrap {
+  position: relative;
+}
+
+.userBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  background: transparent;
+  color: var(--white);
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.userBtn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.userText {
+  text-align: right;
+  line-height: 1.1;
+}
+
+.userName {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.userSub {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.avatar {
+  height: 36px;
+  width: 36px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  width: 180px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 12px 24px rgba(2, 8, 23, 0.12);
+  overflow: hidden;
+}
+
+.dropdownBtn {
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdownBtn:hover {
+  background: #f8fafc;
+}
+
+.dropdownBtn--danger {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .topbar__menuBtn {
+    display: inline-flex;
+  }
+  .userText {
+    display: none;
+  }
+}
